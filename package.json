@@ -14,7 +14,7 @@
     },
     "scripts": {
         "serve": "npm run serve --workspace=torii-client/webapp",
-        "build": "npm run build --workspaces",
+        "build": "npm run build --workspace=torii-client/webapp",
         "lint": "npm run lint --workspace=torii-client/webapp",
         "tauri": "tauri",
         "fix-windows-version": "tsx .github/scripts/fix-windows-versioning.ts",
