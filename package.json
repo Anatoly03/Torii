@@ -18,7 +18,8 @@
         "lint": "npm run lint --workspace=torii-client/webapp",
         "tauri": "tauri",
         "fix-windows-version": "tsx .github/scripts/fix-windows-versioning.ts",
-        "add-signing-public-key": "tsx .github/scripts/add-signing-public-key.ts ",
+        "add-signing-public-key": "tsx .github/scripts/add-signing-public-key.ts",
+        "bump-version": "tsx .github/scripts/bump-version.ts",
         "version": "tsx .github/scripts/print-tauri-version.ts",
         "docs": "npm run docs --workspace=torii-client/webapp"
     }

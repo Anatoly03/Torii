@@ -10,6 +10,11 @@ on:
 #     branches:
 #       - master
   workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version identifier (e.g. 0.0.0-dev11)'
+        required: true
+        type: string
 
 jobs:
   publish-tauri:
