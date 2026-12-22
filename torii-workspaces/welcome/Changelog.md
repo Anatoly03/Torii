@@ -1,4 +1,6 @@
-# Changelog
+# Changelog 
+
+*Letter from the Torii Author: dev10 is a very tiny patch that doesn't have many features and the first update after a several month break: Over the past months I got a bit demotivated because a lot of similar projects move at a faster pace with vibe coding while I prefer to keep this project 100% human-written. This also means that the pacing at which I create this app is slow. I plan to make the next updates smaller in scope to release a bit more frequently.*
 
 ---
 
