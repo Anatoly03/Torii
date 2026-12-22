@@ -4,6 +4,12 @@
 
 ---
 
+### [v0.0.0-dev11](https://github.com/Anatoly03/Torii/releases/tag/app-v0.0.0-dev11)
+
+- TBA
+
+---
+
 ### [v0.0.0-dev10](https://github.com/Anatoly03/Torii/releases/tag/app-v0.0.0-dev10)
 
 - Add plugin: Recent Projects
