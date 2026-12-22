@@ -31,6 +31,9 @@ onUnmounted(() => {
 
 <style lang="scss" scoped>
 .view-application-content {
+    display: flex;
+    flex-direction: column;
     flex: 1;
+    min-height: 0;
 }
 </style>
