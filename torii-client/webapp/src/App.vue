@@ -1,5 +1,5 @@
 <template>
-    <view-header />
+    <view-header-title />
     <main class="view-application-content">
         <router-view />
     </main>
@@ -9,7 +9,7 @@
 import { onMounted, onUnmounted } from 'vue';
 import { watchLocale } from './composables/watch-locale.ts';
 import { loadSettings } from './stores/settings.ts';
-import ViewHeader from './components/ViewHeader.vue';
+import ViewHeaderTitle from './components/ViewHeaderTitle.vue';
 
 watchLocale();
 loadSettings();
