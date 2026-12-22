@@ -1,5 +1,6 @@
 import { ref } from 'vue';
 import { WebviewWindow } from '@tauri-apps/api/webviewWindow';
+import { LogicalPosition } from '@tauri-apps/api/dpi';
 
 /**
  * @brief The instance of the settings window. There can only be one settings
@@ -35,6 +36,9 @@ export async function openSettingsWindow() {
         title: 'Settings',
         width: 860,
         height: 500,
+        titleBarStyle: 'overlay',
+        trafficLightPosition: new LogicalPosition(18, 18),
+        hiddenTitle: true,
         center: true,
         resizable: true,
         fullscreen: false,
