@@ -10,8 +10,17 @@ on:
 #     branches:
 #       - master
   workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release version identifier (e.g. 0.0.0-dev11)'
+        required: true
+        type: string
 
 jobs:
+
+  # First build the application binaries for MacOS, Linux and Windows.
+  # Put them into a new draft release tag.
+
   publish-tauri:
     permissions:
       contents: write
@@ -19,7 +28,6 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # we currently only build for macs and linux while in early development
         include:
         #   - platform: 'macos-latest' # for Arm based macs (M1 and above).
         #     args: '--target aarch64-apple-darwin'
@@ -96,3 +104,26 @@ jobs:
           releaseDraft: true
           prerelease: true # set this to false when we release stable versions.
           args: ${{ matrix.args }}
+
+  # After the build succeeded, we expect to update the version metadata.
+  # Then, commit the new version metadata.
+
+  update-metadata:
+    needs: publish-tauri
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          persist-credentials: true
+
+      - name: Bump version metadata
+        run: npm run bump-version ${{ inputs.version }}
+
+      - name: Commit and push
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore: bump version to `v${{ inputs.version }}`"

@@ -109,6 +109,7 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
 
 ### `v0.0.0-dev11` [NEXT]
 
+-   [ ] Fix automatic updating
 -   [ ] Edit Mode: drag and drop images and text
 -   [ ] View Mode: Fix: Local files/ relative paths should be clickable
 -   [ ] Breadcrumb Header
