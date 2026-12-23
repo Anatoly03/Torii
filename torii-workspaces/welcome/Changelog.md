@@ -4,8 +4,9 @@
 
 ---
 
-### [v0.0.0-dev11](https://github.com/Anatoly03/Torii/releases/tag/app-v0.0.0-dev11)
+### [v0.0.1-11](https://github.com/Anatoly03/Torii/releases/tag/app-v0.0.0-dev11)
 
+- Changed versioning number to use only numeric prerelease values. This fixes versions `dev9` and `dev10` having dead-end installers and not auto-updating.
 - TBA
 
 ---

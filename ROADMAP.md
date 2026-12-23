@@ -105,18 +105,19 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
 -   [x] Client Refactoring (Vue webapp and plugins first steps)
 -   [x] Edit Mode: Remove: Open URL on link click
 -   [x] View Mode: Hide autocomplete
--   [ ] View Mode: Fix: Remote URL should be clickable
+-   [x] View Mode: Fix: Remote URL should be clickable
 
-### `v0.0.0-dev11` [NEXT]
+### `v0.0.1-11` [NEXT]
 
 -   [ ] Fix automatic updating
+    -   [ ] Switch to numeric patch numbers
 -   [ ] Edit Mode: drag and drop images and text
 -   [ ] View Mode: Fix: Local files/ relative paths should be clickable
 -   [ ] Breadcrumb Header
 -   [ ] Implement Rust path normalization in workspace and record
 -   [ ] Autocomplete should fill encoded paths (e.g. space should become `%20`)
 
-### `v0.0.0-dev12`
+### `v0.0.1-12`
 
 -   [ ] Continue Client Refactoring: Split the project features into composables
     -   [ ] `useProjectFiles()`
@@ -130,7 +131,7 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
     -   [ ] Source Mode: Raw source of the file, only when MIME type is not a binary.
     -   [ ] Source Mode: Use [codemirror](https://codemirror.net)
 
-### `v0.0.0-dev13`
+### `v0.0.1-13`
 
 -   [ ] Add `entity.config.json` API
 -   [ ] Add component manager collapsable sidebar
@@ -141,7 +142,7 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
 -   [ ] Add Banner component config: Offset Y, Offset X, Zoom
 -   [ ] Render Banner image with offset
 
-### `v0.0.0-dev14`
+### `v0.0.1-14`
 
 -   [ ] Define CSS variables, modularize CSS
 -   [ ] Add UX to move banner offset in edit mode. (scroll, zoom)
@@ -149,7 +150,7 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
     -   [ ] Infobox Definition Component: Table, Attributes, Types
     -   [ ] Values stored `config.json`, as well as relative component definition path.
 
-### `v0.0.0-dev15`
+### `v0.0.1-15`
 
 -   [ ] Refactor to Theme Support
     -   [ ] Light Mode
@@ -157,7 +158,7 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
 -   [ ] Opt-In Setting: Citation Tracking Component (Store URLs for uploaded Images and inserted content.)
 -   [ ] Fix bug where opening new record sometimes scrolls to an offset.
 
-### `v0.0.0-dev16`
+### `v0.0.1-16`
 
 -   [ ] Extend Markdown
     -   [ ] Image embed support (new images are stored as a child-record in this records' directory)
@@ -165,14 +166,14 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
 -   [ ] Add ability to rename files with fixes in backlinks
     -   [ ] Add component trait method `rename_link`: Invoked on records with backlinks, rename link within component.
 
-### `v0.0.0-dev17`
+### `v0.0.1-17`
 
 -   [ ] Export one record
     -   [ ] PDF
     -   [ ] HTML
     -   [ ] LaTeX
 
-### `v0.0.0-dev18`
+### `v0.0.1-18`
 
 -   [ ] Export one record
     -   [ ] LaTeX
@@ -189,7 +190,7 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
     -   [ ] Security: `cargo deny`
     -   [ ] Security: `cargo audit`, `npm audit`
 
-### `v0.0.0-dev19`
+### `v0.0.1-19`
 
 -   [ ] Refactor to an embeddable localization system.
     -   [ ] In dev builds, they are linked with the repository.
@@ -198,19 +199,19 @@ Due to my Bachelors' thesis I took a 3 week break from Torii here and `dev9` sho
     -   [ ] All localization key-values should be editable.
     -   [ ] User Interface for vertical line: Singular, plural, with bracket placeholders.
 
-### `v0.0.0-dev20`
+### `v0.0.1-20`
 
 -   [ ] Refactor to an embeddable client-plugin system. (Currently, statically link all plugins, no dynamic loading)
 -   [ ] General Keybinds and keybinds to overwrite [TipTap Keybinds](https://tiptap.dev/docs/editor/core-concepts/keyboard-shortcuts)
 
-### `v0.0.0-dev21`
+### `v0.0.1-21`
 
 -   [ ] Add project icon
 -   [ ] FULLY COVERED CODE REVIEW BEFORE FIRST RELEASE
 -   [ ] Full Code Documentation
 -   [ ] Enable "Require PR before merging" to branch protection rules (require approvals)
 
-### `v0.0.1` Daiishi 台石
+### `v0.0.2` Daiishi 台石
 
 -   [ ] Refactor to an embeddable theme system.
     -   [ ] In dev builds, they are linked with the repository styles.

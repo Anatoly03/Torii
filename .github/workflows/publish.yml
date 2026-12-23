@@ -11,6 +11,15 @@ on:
 #       - master
   workflow_dispatch:
     inputs:
+    #   version:
+    #     description: 'Release version identifier (e.g. 0.0.0-dev11)'
+    #     required: true
+    #     type: choice
+    #     options:
+    #       - major
+    #       - minor
+    #       - patch
+    #       - prerelease
       version:
         description: 'Release version identifier (e.g. 0.0.0-dev11)'
         required: true
@@ -83,9 +92,9 @@ jobs:
           VERSION=$(npm run version --silent)
           echo "version=$VERSION" >> $GITHUB_OUTPUT
 
-      - name: Adjust versioning convention for Windows builds
-        if: matrix.platform == 'windows-latest'
-        run: npm run fix-windows-version
+    #   - name: Adjust versioning convention for Windows builds
+    #     if: matrix.platform == 'windows-latest'
+    #     run: npm run fix-windows-version
 
       - name: Inject signing public key into config
         run: npm run add-signing-public-key
